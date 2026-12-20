@@ -1,0 +1,5 @@
+# Example targets for: python3 ip_geolocation_osint.py --file samples/sample_ips.txt
+# Well-known public DNS resolver addresses, used here as harmless examples.
+8.8.8.8        # Google Public DNS
+1.1.1.1        # Cloudflare DNS
+192.168.1.1    # private address: classified locally, never sent to the API
